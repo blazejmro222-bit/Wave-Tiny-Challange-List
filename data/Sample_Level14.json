@@ -1,0 +1,18 @@
+{
+    "id": 110904913,
+    "name": "I Like Your Wave",
+    "author": "Taublix",
+    "creators": ["Taublix"],
+    "verifier": "Taublix",
+    "verification": "https://youtu.be/oeGo92ign-o?si=xyCVsSpe__29MvBB",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/36SKKeShoJU?si=5r4aYC5VH5jRqLx0",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

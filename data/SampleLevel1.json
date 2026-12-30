@@ -1,0 +1,18 @@
+{
+    "id": 111331076,
+    "name": "Difficultygyaat",
+    "author": "Valdis2",
+    "creators": ["Valdis2", "Valdis2", "Valdis2"],
+    "verifier": "Valdis2",
+    "verification": "https://youtu.be/JkCjRtLZ4ls",
+    "percentToQualify": 100,
+    "password": "free copy",
+    "records": [
+        {
+            "user": "Taublix",
+            "link": "https://youtu.be/KM9WwiHrS9I?si=V_qIIEQy8BFoCpJK",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

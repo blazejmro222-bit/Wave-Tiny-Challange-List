@@ -1,0 +1,18 @@
+{
+    "id":111422600,
+    "name": "choclate chips wave",
+    "author": "Taublix",
+    "creators": ["Taublix Lorenko"],
+    "verifier": "Taublix",
+    "verification": "https://www.youtube.com/watch?v=1AL0DqNkG3I&ab_channel=Taublix",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/qAvT_PrQHPc?si=GBjctMXP_LgriO0x",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

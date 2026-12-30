@@ -1,0 +1,24 @@
+{
+    "id": 107371774,
+    "name": "Vengeance",
+    "author": "Taublix",
+    "creators": ["Taublix"],
+    "verifier": "Taublix",
+    "verification": "https://youtu.be/7ieoEVnTWoM?si=irw95uWfs0J4mse-",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/acaZxXT-mLU?si=bvxWpJK8jnK9m74k",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "zim",
+            "link": "https://youtu.be/ZGtkSw3EAoc?si=wfiygXjkwV-_FN8_",
+            "percent": 100,
+            "hz": 140
+        }
+    ]
+}

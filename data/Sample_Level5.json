@@ -1,0 +1,24 @@
+{
+    "id": 111344643,
+    "name": "gyaat dance",
+    "author": "Valdis2",
+    "creators": ["Valdis2"],
+    "verifier": "Valdis2",
+    "verification": "https://youtu.be/e1lLmH7OKYM",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Taublix",
+            "link": "https://www.youtube.com/watch?v=4oRXP5lGfdc&ab_channel=Taublix",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/K6XEdyJ5hiE?si=yx-HpBxVqaIT19x5",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

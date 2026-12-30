@@ -1,0 +1,18 @@
+{
+    "id": 110050039,
+    "name": "Twisted Dimension",
+    "author": "Taublix",
+    "creators": ["Taublix"],
+    "verifier": "Taublix",
+    "verification": "https://youtu.be/fr4XRfMs0Ys?si=5OkNBmD4cb2PjYRm",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/UyEFEKA4RBE?si=Y9EuzW_maz7Dv4qV",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

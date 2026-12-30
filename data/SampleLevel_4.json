@@ -1,0 +1,24 @@
+{
+    "id": 111343437,
+    "name": "Challenge wavepw",
+    "author": "Valdis2",
+    "creators": ["Valdis2"],
+    "verifier": "Valdis2",
+    "verification": "https://youtu.be/_uSJXx15wiA?si=2lWMNiiawivvsJpR",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/aW248gtnyMc?si=CYTzIr3Eid5AnJJi",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Taublix",
+            "link": "https://youtu.be/ivK_A0NUe6Q?si=tu43sEHidiD2h5TB",
+            "percent": 100,
+            "hz": 140
+        }
+    ]
+}

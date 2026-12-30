@@ -1,0 +1,31 @@
+{
+    "id": 109476023,
+    "name": "Elevator Wave",
+    "author": "Taublix",
+    "creators": ["Taublix"],
+    "verifier": "Taublix",
+    "verification": "https://youtu.be/nP4d00IDMQ4",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Zim",
+            "link": "https://www.youtube.com/watch?v=66_dAvD6guQ",
+            "percent": 100,
+            "hz": 144
+        },
+        {
+            "user": "Valdis2",
+            "link": "https://youtu.be/iGA95hSwycU",
+            "percent": 100,
+            "hz": 144
+        },
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/AKzDz0P4nNo?si=u_l3fZPw6WXoFs0b",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
+

@@ -1,0 +1,24 @@
+{
+    "id": 111388954,
+    "name": "Jir World",
+    "author": "Lorenko",
+    "creators": ["Lorenko"],
+    "verifier": "Lorenko",
+    "verification": "https://youtu.be/EC3ZVFS2oUI",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/NUwlkFrT8pU?si=1i3-pJIMcanefD5c",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Taublix",
+            "link": "https://youtu.be/QL7k5QrvEG4?si=gAEMlR_Hd5fJPYdY",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "id": 111333693,
+    "name": "cps wave",
+    "author": "Valdis2",
+    "creators": ["Valdis2"],
+    "verifier": "Valdis2",
+    "verification": "https://youtu.be/CbIWc2vz_Aw",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "lhperson",
+            "link": "https://youtu.be/MP_FwpwBuL4?si=_uDbywSnwda06g3z",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Taublix",
+            "link": "https://youtu.be/_ope7fYR1X4?si=hSYcIESy2P8wM4zr",
+            "percent": 100,
+            "hz": 140
+        }
+    ]
+}
